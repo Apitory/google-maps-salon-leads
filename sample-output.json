@@ -1,0 +1,16 @@
+{
+  "name": "Red Stella Salon",
+  "category": "Hair salon",
+  "address": "5117 N Lamar Blvd, Austin, TX 78751",
+  "rating": 4.7,
+  "reviewsCount": 1513,
+  "contactFound": true,
+  "_contact": {
+    "emails": [
+      "redstella@redstellaaustin.com"
+    ],
+    "phones": [
+      "5124336762"
+    ]
+  }
+}
